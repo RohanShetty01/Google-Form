@@ -1,0 +1,107 @@
+    <link rel="stylesheet" href="style.css">
+   <h1>Course Registration Form</h1>
+    <form action="response.html">
+      <fieldset>
+        <legend>Personal Details</legend>
+        <table>
+          <tr>
+            <td><label for="">First Name</label></td>
+            <td><input type="text" placeholder="Ex:Rohan" required /><br /></td>
+          </tr>
+
+          <tr>
+            <td><label for="">Surname</label></td>
+            <td><input type="text" placeholder="Ex:Shetty" required /><br /></td>
+          </tr>
+
+          <tr>
+            <td><label for="">Mobile No</label></td>
+            <td><input type="tel" required placeholder="Ex:9964675546" /><br /></td>
+          </tr>
+
+          <tr>
+            <td><label for="">Email</label></td>
+            <td><input type="email" placeholder="Ex:@gmail"  required /><br /></td>
+          </tr>
+
+          <tr>
+            <td><label for="">Password</label></td>
+            <td><input type="Password" placeholder="6 character " required minlength="6" /><br /></td>
+          </tr>
+
+          <tr>
+            <td><label for="">confirm Password</label></td>
+            <td><input type="password" placeholder="6 character " required /><br /></td>
+          </tr>
+
+          <tr>
+            <td><label for="">DOB</label></td>
+            <td><input type="date" required /><br /></td>
+          </tr>
+
+          <tr>
+            <td><label for="">Gender</label></td>
+            <td>
+              <input type="radio" name="gender"/>Male
+               <input type="radio"name="gender" />Female
+              <input type="radio" name="gender"/>Gay
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="">Select Country</label></td>
+            <td>
+              <select name="" id="">
+                <option value="">India</option>
+                <option value="">USA</option>
+                <option value="">Germany</option>
+              </select>
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for=""> Upload File</label></td>
+            <td><input type="file" /><br /></td>
+          </tr>
+          <tr>
+            <td><input type="reset" name="" id="" /></td>
+          </tr>
+          
+         
+        </table>
+      </fieldset>
+      <br>
+   
+
+    <fieldset>
+        
+      <legend>course Details</legend>
+<table>
+  <tr>
+    <td> <label for="">select course</label></td>
+    <td><select name="" id="">
+    <option value="">python fullstack</option>
+    <option value="">java fullstack</option>
+    <option value="">mern stack</option>
+</select><br></td>
+  </tr>
+
+  <tr>
+    <td><label for="">Delivery Mode</label></td>
+    <td>
+<input type="radio" name="dm">online
+<input type="radio"name="dm">offline <br</td>
+  </tr>
+
+<tr>
+  <td><label for="">Comments</label> <br></td>
+  <td><textarea name="" id="" rows="5" cols="45"></textarea></td>
+</tr>
+
+
+</table>
+    </fieldset>
+ </form>
+ <tr>
+            <td><input type="submit" /></td>
+          </tr>

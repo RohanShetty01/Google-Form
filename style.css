@@ -1,0 +1,62 @@
+body {
+  background: #020024;
+  background: linear-gradient(
+    90deg,
+    rgba(2, 0, 36, 1) 0%,
+    rgba(9, 9, 121, 1) 35%,
+    rgba(0, 212, 255, 1) 100%
+  );
+  color: aqua;
+  @import url("https://fonts.cdnfonts.com/css/google-sans");
+  font-family: "Product Sans", sans-serif;
+}
+
+form {
+  width: 500px;
+}
+
+fieldset {
+  border: 3px solid black;
+  border-radius: 20px;
+}
+
+input:required {
+  border: 3px solid black;
+}
+
+input:optional {
+  border: 3px dotted;
+}
+
+input:read-only {
+  background-color: pink;
+  color: red;
+}
+
+input[type="radio"]:checked {
+  height: 20px;
+  width: 20px;
+}
+
+input[type="radio"]:checked + label {
+  color: red;
+}
+
+input[type="submit"] {
+  border: 3px solid cyan;
+  border-radius: 6px;
+}
+input[type="reset"] {
+  border: 3px solid cyan;
+  border-radius: 6px;
+}
+
+select {
+  background-color: orange;
+  border-radius: 15px;
+  cursor: pointer;
+}
+
+input:focus{
+    background-color: pink;
+}
